@@ -102,7 +102,7 @@ project/
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/brazilian-ecommerce-project.git
+git clone https://github.com/Mariam-1611/Brazilian-E-Commerce-Data-Security-Analysis-Project
 cd brazilian-ecommerce-project
 ```
 
